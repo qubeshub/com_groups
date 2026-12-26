@@ -71,7 +71,7 @@ $this->css('introduction.css', 'system')
 					</div>
 					<ul>
 						<?php foreach ($this->mygroups['invitees'] as $invite) : ?>
-							<li><?php echo $this->escape($invite->description); ?><button type="submit" form="hz-post-action" formaction="<?php echo Route::url('index.php?option=com_groups&cn='.$invite->cn.'&task=accept'); ?>">Accept Invite</button></li>
+							<li><?php echo $this->escape($invite->description); ?><button type="submit" form="hz-post-action" formaction="<?php echo Route::url('index.php?option=com_groups&cn='.$invite->cn.'&task=accept'); ?>" class="btn accept-invite">Accept Invite</button></li>
 						<?php endforeach; ?>
 					</ul>
 				</div>
@@ -85,7 +85,7 @@ $this->css('introduction.css', 'system')
 					</div>
 					<ul>
 						<?php foreach ($this->mygroups['applicants'] as $applicant) : ?>
-							<li><?php echo $this->escape($applicant->description); ?><button type="submit" form="hz-post-action" formaction="<?php echo Route::url('index.php?option=com_groups&cn='.$applicant->cn.'&task=cancel'); ?>">Cancel Request</button></li>
+							<li><?php echo $this->escape($applicant->description); ?><button type="submit" form="hz-post-action" formaction="<?php echo Route::url('index.php?option=com_groups&cn='.$applicant->cn.'&task=cancel'); ?>" class="btn cancel-request">Cancel Request</button></li>
 						<?php endforeach; ?>
 					</ul>
 				</div>
